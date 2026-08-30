@@ -1,0 +1,12 @@
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+**/.git
+.DS_Store
+**/.DS_Store
+data/*.sqlite*
+**/data/*.sqlite*
+backend/data/database.sqlite*
+.env
